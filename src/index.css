@@ -1,0 +1,65 @@
+:root {
+  --black: #06040a;
+  --black-2: #0e0917;
+  --black-3: #161024;
+  --white: #ffffff;
+  --white-soft: #faf7ff;
+  --purple: #8b5cf6;
+  --purple-deep: #6d28d9;
+  --purple-soft: #c084fc;
+  --pink: #ff3d9a;
+  --pink-soft: #f472b6;
+  --ink-dark: #09060e;
+  --ink-muted: #524769;
+  --ink-light: #ffffff;
+  --ink-light-muted: rgba(255, 255, 255, 0.7);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: var(--white);
+  background: var(--black);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  background: var(--black);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--black);
+  color: var(--white);
+  overflow-x: clip;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--pink);
+  color: var(--white);
+}

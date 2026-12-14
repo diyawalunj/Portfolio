@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 896" width="640" height="896">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07050c"/>
+      <stop offset="55%" stop-color="#170a2b"/>
+      <stop offset="100%" stop-color="#2b0c2e"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="72%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#ff3d9a" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#07050c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="24%" cy="74%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#07050c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="896" rx="36" fill="url(#bg)"/>
+  <rect width="640" height="896" rx="36" fill="url(#orb1)"/>
+  <rect width="640" height="896" rx="36" fill="url(#orb2)"/>
+  <rect x="24" y="24" width="592" height="848" rx="26" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+  <rect x="38" y="38" width="564" height="820" rx="20" fill="none" stroke="rgba(244,114,182,0.35)" stroke-width="1" stroke-dasharray="6 6"/>
+
+  <!-- Top badge -->
+  <text x="58" y="88" fill="#f472b6" font-family="monospace" font-size="20" font-weight="700" letter-spacing="4">EDITION // 01</text>
+  <text x="582" y="88" text-anchor="end" fill="#ffffff" font-family="monospace" font-size="20" opacity="0.75">HACKATHON</text>
+
+  <!-- Central Geometric Crest -->
+  <g transform="translate(320 350)">
+    <circle r="158" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <circle r="126" fill="none" stroke="#ff3d9a" stroke-width="2" stroke-dasharray="10 8"/>
+    <circle r="92" fill="rgba(168,85,247,0.14)" stroke="#c084fc" stroke-width="1.5"/>
+    <path d="M0 -132 L22 -22 L132 0 L22 22 L0 132 L-22 22 L-132 0 L-22 -22 Z" fill="url(#foil)" opacity="0.92"/>
+    <circle r="34" fill="#07050c" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="0" y="10" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="800">01</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="58" y="595" fill="#c084fc" font-family="monospace" font-size="19" font-weight="700" letter-spacing="3">A PROUD MILESTONE</text>
+  <text x="58" y="665" fill="#ffffff" font-family="sans-serif" font-size="62" font-weight="800" letter-spacing="-1">1st Prize</text>
+  <text x="58" y="726" fill="#ff4da6" font-family="Georgia, serif" font-style="italic" font-size="48" font-weight="700">Innovate Maharashtra</text>
+
+  <!-- Bottom Meta -->
+  <line x1="58" y1="775" x2="582" y2="775" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+  <text x="58" y="818" fill="#ffffff" font-family="monospace" font-size="18" opacity="0.8">DIYA WALUNJ · INNOVATION</text>
+</svg>
